@@ -13,7 +13,7 @@ import { truncateText } from '@shared/text-utils'
 import { getMeta, selectQueueUsersRoundRobin, setMeta } from '../db/metadata'
 import type { Env } from '../env'
 
-export const AI_EMBEDDING_MODEL = '@cf/qwen/qwen3-embedding-0.6b'
+export const AI_EMBEDDING_MODEL = '@cf/baai/bge-m3'
 const AI_EMBEDDING_DIMS = 1024
 const EMBED_TEXT_MAX_CHARS = 4_000
 const MAX_SEMANTIC_VECTORS = 8_000
