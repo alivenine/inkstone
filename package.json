@@ -57,7 +57,7 @@
     "client-zip": "2.5.0",
     "clsx": "^2.1.1",
     "dompurify": "^3.4.13",
-    "hono": "4.12.34",
+    "hono": "4.13.28",
     "idb-keyval": "^6.3.0",
     "katex": "^0.18.1",
     "lucide-react": "^1.28.0",
